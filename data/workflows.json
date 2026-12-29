@@ -10207,71 +10207,6 @@
   ],
   "test-integration-minikube_containerd": [
     {
-      "id": "22547_1",
-      "run_id": "49530221454",
-      "ref_name": "main",
-      "pull_request": {
-        "id": "",
-        "author": "",
-        "title": ""
-      },
-      "summary": {
-        "conclusion": "failure",
-        "pass": [
-          "TestMultiTenancyTokenReviewNamespacePolicy",
-          "TestAdviseNetworkpolicyGadget",
-          "TestContainerFiltering",
-          "TestDatasourceContainers",
-          "TestSchedCLS",
-          "TestSnapshotProcess",
-          "TestTCPDump",
-          "TestTopBlockio",
-          "TestTopFile",
-          "TestTopProcess",
-          "TestTopTcp",
-          "TestTraceBind",
-          "TestTraceCapabilities",
-          "TestTraceDNS",
-          "TestTraceDNSTCP",
-          "TestTraceExec",
-          "TestTraceFSSlower",
-          "TestTraceLink",
-          "TestTraceMount",
-          "TestTraceOomKill",
-          "TestTraceOpen",
-          "TestTraceRename",
-          "TestTraceSignal",
-          "TestTraceSNI",
-          "TestTraceSNI_IPv6",
-          "TestTraceTCP",
-          "TestTraceloop"
-        ],
-        "fail": [
-          "TestSnapshotSocket"
-        ],
-        "skip": [
-          "TestEnrichmentPodLabelExistingPod",
-          "TestEnrichmentPodLabelNewPod",
-          "TestListContainers",
-          "TestWatchCreatedContainers",
-          "TestWatchDeletedContainers",
-          "TestPodWithSecurityContext",
-          "TestAuditSeccomp",
-          "TestDatasourceContainersPreCreate",
-          "TestCiGpu",
-          "TestRunInsecure",
-          "TestCiStacks",
-          "TestIterMapElem",
-          "TestCiUprobe",
-          "TestGpuTop",
-          "TestGpuTopPerPid",
-          "TestProfileCpuOtelStacks",
-          "TestTraceGpuStarvation",
-          "TestTraceTCPretrans"
-        ]
-      }
-    },
-    {
       "id": "22551_1",
       "run_id": "49549172053",
       "ref_name": "6080/merge",
@@ -16590,12 +16525,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-minikube_cri-o": [
+    },
     {
-      "id": "22547_1",
-      "run_id": "49530221454",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -16632,6 +16565,7 @@
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": null,
@@ -16656,7 +16590,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-minikube_cri-o": [
     {
       "id": "22551_1",
       "run_id": "49549172053",
@@ -23025,12 +22961,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-minikube_docker": [
+    },
     {
-      "id": "22547_1",
-      "run_id": "49530221454",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -23044,7 +22978,6 @@
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -23068,6 +23001,7 @@
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": null,
@@ -23079,6 +23013,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -23091,7 +23026,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-minikube_docker": [
     {
       "id": "22551_1",
       "run_id": "49549172053",
@@ -29447,6 +29384,71 @@
           "TestTraceTCPretrans"
         ]
       }
+    },
+    {
+      "id": "22701_1",
+      "run_id": "52506150249",
+      "ref_name": "main",
+      "pull_request": {
+        "id": "",
+        "author": "",
+        "title": ""
+      },
+      "summary": {
+        "conclusion": "success",
+        "pass": [
+          "TestMultiTenancyTokenReviewNamespacePolicy",
+          "TestAdviseNetworkpolicyGadget",
+          "TestContainerFiltering",
+          "TestDatasourceContainers",
+          "TestDatasourceContainersPreCreate",
+          "TestSchedCLS",
+          "TestSnapshotProcess",
+          "TestSnapshotSocket",
+          "TestTCPDump",
+          "TestTopBlockio",
+          "TestTopFile",
+          "TestTopProcess",
+          "TestTopTcp",
+          "TestTraceBind",
+          "TestTraceCapabilities",
+          "TestTraceDNS",
+          "TestTraceDNSTCP",
+          "TestTraceExec",
+          "TestTraceFSSlower",
+          "TestTraceLink",
+          "TestTraceMount",
+          "TestTraceOomKill",
+          "TestTraceOpen",
+          "TestTraceRename",
+          "TestTraceSignal",
+          "TestTraceSNI",
+          "TestTraceSNI_IPv6",
+          "TestTraceTCP",
+          "TestTraceTLS",
+          "TestTraceloop"
+        ],
+        "fail": null,
+        "skip": [
+          "TestEnrichmentPodLabelExistingPod",
+          "TestEnrichmentPodLabelNewPod",
+          "TestListContainers",
+          "TestWatchCreatedContainers",
+          "TestWatchDeletedContainers",
+          "TestPodWithSecurityContext",
+          "TestAuditSeccomp",
+          "TestCiGpu",
+          "TestRunInsecure",
+          "TestCiStacks",
+          "TestIterMapElem",
+          "TestCiUprobe",
+          "TestGpuTop",
+          "TestGpuTopPerPid",
+          "TestProfileCpuOtelStacks",
+          "TestTraceGpuStarvation",
+          "TestTraceTCPretrans"
+        ]
+      }
     }
   ],
   "test-integration-non-k8s-ig_containerd": [
@@ -33438,70 +33440,6 @@
     }
   ],
   "test-integration-aks_AzureLinux-amd64": [
-    {
-      "id": "22252_1",
-      "run_id": "43209124525",
-      "ref_name": "main",
-      "pull_request": {
-        "id": "",
-        "author": "",
-        "title": ""
-      },
-      "summary": {
-        "conclusion": "success",
-        "pass": [
-          "TestMultiTenancyTokenReviewNamespacePolicy",
-          "TestAdviseNetworkpolicyGadget",
-          "TestContainerFiltering",
-          "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
-          "TestSchedCLS",
-          "TestSnapshotProcess",
-          "TestSnapshotSocket",
-          "TestTCPDump",
-          "TestTopBlockio",
-          "TestTopFile",
-          "TestTopProcess",
-          "TestTopTcp",
-          "TestTraceBind",
-          "TestTraceDNS",
-          "TestTraceDNSTCP",
-          "TestTraceExec",
-          "TestTraceFSSlower",
-          "TestTraceLink",
-          "TestTraceMount",
-          "TestTraceOomKill",
-          "TestTraceOpen",
-          "TestTraceRename",
-          "TestTraceSignal",
-          "TestTraceSNI",
-          "TestTraceSNI_IPv6",
-          "TestTraceTCP",
-          "TestTraceloop"
-        ],
-        "fail": null,
-        "skip": [
-          "TestEnrichmentPodLabelExistingPod",
-          "TestEnrichmentPodLabelNewPod",
-          "TestListContainers",
-          "TestWatchCreatedContainers",
-          "TestWatchDeletedContainers",
-          "TestPodWithSecurityContext",
-          "TestAuditSeccomp",
-          "TestCiGpu",
-          "TestRunInsecure",
-          "TestCiStacks",
-          "TestIterMapElem",
-          "TestCiUprobe",
-          "TestGpuTop",
-          "TestGpuTopPerPid",
-          "TestProfileCpuOtelStacks",
-          "TestTraceCapabilities",
-          "TestTraceGpuStarvation",
-          "TestTraceTCPretrans"
-        ]
-      }
-    },
     {
       "id": "22269_1",
       "run_id": "43844702064",
@@ -39488,12 +39426,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-aks_AzureLinux-arm64": [
+    },
     {
-      "id": "22269_1",
-      "run_id": "43844702064",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -39501,13 +39437,12 @@
         "title": ""
       },
       "summary": {
-        "conclusion": "failure",
+        "conclusion": "success",
         "pass": [
           "TestMultiTenancyTokenReviewNamespacePolicy",
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -39524,16 +39459,16 @@
           "TestTraceLink",
           "TestTraceMount",
           "TestTraceOomKill",
+          "TestTraceOpen",
           "TestTraceRename",
           "TestTraceSignal",
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
-        "fail": [
-          "TestTraceOpen"
-        ],
+        "fail": null,
         "skip": [
           "TestEnrichmentPodLabelExistingPod",
           "TestEnrichmentPodLabelNewPod",
@@ -39542,6 +39477,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -39555,7 +39491,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-aks_AzureLinux-arm64": [
     {
       "id": "22272_1",
       "run_id": "43860420590",
@@ -45541,12 +45479,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-aks_Ubuntu-amd64": [
+    },
     {
-      "id": "22250_1",
-      "run_id": "43205344026",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -45560,7 +45496,6 @@
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -45583,6 +45518,7 @@
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": null,
@@ -45594,6 +45530,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -45607,7 +45544,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-aks_Ubuntu-amd64": [
     {
       "id": "22252_1",
       "run_id": "43209124525",
@@ -51588,12 +51527,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-aks_Ubuntu-arm64": [
+    },
     {
-      "id": "22250_1",
-      "run_id": "43205344026",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -51607,7 +51544,6 @@
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -51630,6 +51566,7 @@
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": null,
@@ -51641,6 +51578,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -51654,7 +51592,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-aks_Ubuntu-arm64": [
     {
       "id": "22252_1",
       "run_id": "43209124525",
@@ -57618,6 +57558,71 @@
     {
       "id": "22700_1",
       "run_id": "52492315749",
+      "ref_name": "main",
+      "pull_request": {
+        "id": "",
+        "author": "",
+        "title": ""
+      },
+      "summary": {
+        "conclusion": "success",
+        "pass": [
+          "TestMultiTenancyTokenReviewNamespacePolicy",
+          "TestAdviseNetworkpolicyGadget",
+          "TestContainerFiltering",
+          "TestDatasourceContainers",
+          "TestSchedCLS",
+          "TestSnapshotProcess",
+          "TestSnapshotSocket",
+          "TestTCPDump",
+          "TestTopBlockio",
+          "TestTopFile",
+          "TestTopProcess",
+          "TestTopTcp",
+          "TestTraceBind",
+          "TestTraceDNS",
+          "TestTraceDNSTCP",
+          "TestTraceExec",
+          "TestTraceFSSlower",
+          "TestTraceLink",
+          "TestTraceMount",
+          "TestTraceOomKill",
+          "TestTraceOpen",
+          "TestTraceRename",
+          "TestTraceSignal",
+          "TestTraceSNI",
+          "TestTraceSNI_IPv6",
+          "TestTraceTCP",
+          "TestTraceTLS",
+          "TestTraceloop"
+        ],
+        "fail": null,
+        "skip": [
+          "TestEnrichmentPodLabelExistingPod",
+          "TestEnrichmentPodLabelNewPod",
+          "TestListContainers",
+          "TestWatchCreatedContainers",
+          "TestWatchDeletedContainers",
+          "TestPodWithSecurityContext",
+          "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
+          "TestCiGpu",
+          "TestRunInsecure",
+          "TestCiStacks",
+          "TestIterMapElem",
+          "TestCiUprobe",
+          "TestGpuTop",
+          "TestGpuTopPerPid",
+          "TestProfileCpuOtelStacks",
+          "TestTraceCapabilities",
+          "TestTraceGpuStarvation",
+          "TestTraceTCPretrans"
+        ]
+      }
+    },
+    {
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -65161,71 +65166,6 @@
   ],
   "test-integration-eks_EKS-amd64": [
     {
-      "id": "22303_1",
-      "run_id": "44486481126",
-      "ref_name": "main",
-      "pull_request": {
-        "id": "",
-        "author": "",
-        "title": ""
-      },
-      "summary": {
-        "conclusion": "failure",
-        "pass": [
-          "TestMultiTenancyTokenReviewNamespacePolicy",
-          "TestAdviseNetworkpolicyGadget",
-          "TestContainerFiltering",
-          "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
-          "TestSchedCLS",
-          "TestSnapshotProcess",
-          "TestSnapshotSocket",
-          "TestTCPDump",
-          "TestTopBlockio",
-          "TestTopFile",
-          "TestTopProcess",
-          "TestTopTcp",
-          "TestTraceBind",
-          "TestTraceDNS",
-          "TestTraceDNSTCP",
-          "TestTraceExec",
-          "TestTraceFSSlower",
-          "TestTraceLink",
-          "TestTraceMount",
-          "TestTraceOomKill",
-          "TestTraceOpen",
-          "TestTraceRename",
-          "TestTraceSignal",
-          "TestTraceSNI",
-          "TestTraceSNI_IPv6",
-          "TestTraceTCP"
-        ],
-        "fail": [
-          "TestTraceloop"
-        ],
-        "skip": [
-          "TestEnrichmentPodLabelExistingPod",
-          "TestEnrichmentPodLabelNewPod",
-          "TestListContainers",
-          "TestWatchCreatedContainers",
-          "TestWatchDeletedContainers",
-          "TestPodWithSecurityContext",
-          "TestAuditSeccomp",
-          "TestCiGpu",
-          "TestRunInsecure",
-          "TestCiStacks",
-          "TestIterMapElem",
-          "TestCiUprobe",
-          "TestGpuTop",
-          "TestGpuTopPerPid",
-          "TestProfileCpuOtelStacks",
-          "TestTraceCapabilities",
-          "TestTraceGpuStarvation",
-          "TestTraceTCPretrans"
-        ]
-      }
-    },
-    {
       "id": "22304_1",
       "run_id": "44486492258",
       "ref_name": "main",
@@ -71584,12 +71524,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-eks_EKS-arm64": [
+    },
     {
-      "id": "22303_1",
-      "run_id": "44486481126",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -71603,7 +71541,6 @@
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -71626,6 +71563,7 @@
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": null,
@@ -71637,6 +71575,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -71650,7 +71589,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-eks_EKS-arm64": [
     {
       "id": "22304_1",
       "run_id": "44486492258",
@@ -78090,12 +78031,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-gke_GKE-amd64": [
+    },
     {
-      "id": "22297_1",
-      "run_id": "44288161338",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -78109,7 +78048,6 @@
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -78119,9 +78057,9 @@
           "TestTopProcess",
           "TestTopTcp",
           "TestTraceBind",
-          "TestTraceCapabilities",
           "TestTraceDNS",
           "TestTraceDNSTCP",
+          "TestTraceExec",
           "TestTraceFSSlower",
           "TestTraceLink",
           "TestTraceMount",
@@ -78130,11 +78068,12 @@
           "TestTraceRename",
           "TestTraceSignal",
           "TestTraceSNI",
+          "TestTraceSNI_IPv6",
           "TestTraceTCP",
-          "TestTraceloop"
+          "TestTraceTLS"
         ],
         "fail": [
-          "TestTraceSNI_IPv6"
+          "TestTraceloop"
         ],
         "skip": [
           "TestEnrichmentPodLabelExistingPod",
@@ -78144,6 +78083,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -78152,12 +78092,14 @@
           "TestGpuTop",
           "TestGpuTopPerPid",
           "TestProfileCpuOtelStacks",
-          "TestTraceExec",
+          "TestTraceCapabilities",
           "TestTraceGpuStarvation",
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-gke_GKE-amd64": [
     {
       "id": "22303_1",
       "run_id": "44486481126",
@@ -84600,12 +84542,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-gke_GKE-arm64": [
+    },
     {
-      "id": "22303_1",
-      "run_id": "44486481126",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -84619,7 +84559,6 @@
           "TestAdviseNetworkpolicyGadget",
           "TestContainerFiltering",
           "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
           "TestSchedCLS",
           "TestSnapshotProcess",
           "TestSnapshotSocket",
@@ -84641,6 +84580,7 @@
           "TestTraceSignal",
           "TestTraceSNI",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": [
@@ -84654,6 +84594,7 @@
           "TestWatchDeletedContainers",
           "TestPodWithSecurityContext",
           "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
           "TestCiGpu",
           "TestRunInsecure",
           "TestCiStacks",
@@ -84667,7 +84608,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-gke_GKE-arm64": [
     {
       "id": "22304_1",
       "run_id": "44486492258",
@@ -91110,6 +91053,72 @@
           "TestTraceTCPretrans"
         ]
       }
+    },
+    {
+      "id": "22701_1",
+      "run_id": "52506150249",
+      "ref_name": "main",
+      "pull_request": {
+        "id": "",
+        "author": "",
+        "title": ""
+      },
+      "summary": {
+        "conclusion": "failure",
+        "pass": [
+          "TestMultiTenancyTokenReviewNamespacePolicy",
+          "TestAdviseNetworkpolicyGadget",
+          "TestContainerFiltering",
+          "TestDatasourceContainers",
+          "TestSchedCLS",
+          "TestSnapshotProcess",
+          "TestSnapshotSocket",
+          "TestTCPDump",
+          "TestTopBlockio",
+          "TestTopFile",
+          "TestTopProcess",
+          "TestTopTcp",
+          "TestTraceBind",
+          "TestTraceCapabilities",
+          "TestTraceDNS",
+          "TestTraceDNSTCP",
+          "TestTraceFSSlower",
+          "TestTraceLink",
+          "TestTraceMount",
+          "TestTraceOomKill",
+          "TestTraceOpen",
+          "TestTraceRename",
+          "TestTraceSignal",
+          "TestTraceSNI",
+          "TestTraceTCP",
+          "TestTraceTLS",
+          "TestTraceloop"
+        ],
+        "fail": [
+          "TestTraceSNI_IPv6"
+        ],
+        "skip": [
+          "TestEnrichmentPodLabelExistingPod",
+          "TestEnrichmentPodLabelNewPod",
+          "TestListContainers",
+          "TestWatchCreatedContainers",
+          "TestWatchDeletedContainers",
+          "TestPodWithSecurityContext",
+          "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
+          "TestCiGpu",
+          "TestRunInsecure",
+          "TestCiStacks",
+          "TestIterMapElem",
+          "TestCiUprobe",
+          "TestGpuTop",
+          "TestGpuTopPerPid",
+          "TestProfileCpuOtelStacks",
+          "TestTraceExec",
+          "TestTraceGpuStarvation",
+          "TestTraceTCPretrans"
+        ]
+      }
     }
   ],
   "test-gadgets_test-gadgets": [
@@ -95916,64 +95925,6 @@
     }
   ],
   "test-gadgets-local_test-gadgets-local-containerd": [
-    {
-      "id": "22547_1",
-      "run_id": "49530221454",
-      "ref_name": "main",
-      "pull_request": {
-        "id": "",
-        "author": "",
-        "title": ""
-      },
-      "summary": {
-        "conclusion": "success",
-        "pass": [
-          "TestContainerFiltering",
-          "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
-          "TestCiGpu",
-          "TestCiStacks",
-          "TestIterMapElem",
-          "TestGpuTop",
-          "TestGpuTopPerPid",
-          "TestProfileCpuOtelStacks/3.13-slim",
-          "TestProfileCpuOtelStacks/3.15-slim",
-          "TestSnapshotProcess",
-          "TestSnapshotSocket",
-          "TestTopBlockio",
-          "TestTopFile",
-          "TestTopProcess",
-          "TestTopTcp",
-          "TestTraceBind",
-          "TestTraceCapabilities",
-          "TestTraceExec",
-          "TestTraceFSSlower",
-          "TestTraceGpuStarvation",
-          "TestTraceLink",
-          "TestTraceMount",
-          "TestTraceOpen",
-          "TestTraceRename",
-          "TestTraceSignal",
-          "TestTraceTCP",
-          "TestTraceloop"
-        ],
-        "fail": null,
-        "skip": [
-          "TestAdviseNetworkpolicyGadget",
-          "TestAuditSeccomp",
-          "TestRunInsecure",
-          "TestSchedCLS",
-          "TestCiUprobe",
-          "TestTCPDump",
-          "TestTraceDNS",
-          "TestTraceDNSTCP",
-          "TestTraceOomKill",
-          "TestTraceSNI",
-          "TestTraceSNI_IPv6",
-          "TestTraceTCPretrans"
-        ]
-      }
-    },
     {
       "id": "22551_1",
       "run_id": "49549172053",
@@ -101742,6 +101693,65 @@
           "TestTraceTLS"
         ]
       }
+    },
+    {
+      "id": "22701_1",
+      "run_id": "52506150249",
+      "ref_name": "main",
+      "pull_request": {
+        "id": "",
+        "author": "",
+        "title": ""
+      },
+      "summary": {
+        "conclusion": "success",
+        "pass": [
+          "TestContainerFiltering",
+          "TestDatasourceContainers",
+          "TestDatasourceContainersPreCreate",
+          "TestCiGpu",
+          "TestCiStacks",
+          "TestIterMapElem",
+          "TestGpuTop",
+          "TestGpuTopPerPid",
+          "TestProfileCpuOtelStacks/3.13-slim",
+          "TestProfileCpuOtelStacks/3.15-slim",
+          "TestSnapshotProcess",
+          "TestSnapshotSocket",
+          "TestTopBlockio",
+          "TestTopFile",
+          "TestTopProcess",
+          "TestTopTcp",
+          "TestTraceBind",
+          "TestTraceCapabilities",
+          "TestTraceExec",
+          "TestTraceFSSlower",
+          "TestTraceGpuStarvation",
+          "TestTraceLink",
+          "TestTraceMount",
+          "TestTraceOpen",
+          "TestTraceRename",
+          "TestTraceSignal",
+          "TestTraceTCP",
+          "TestTraceloop"
+        ],
+        "fail": null,
+        "skip": [
+          "TestAdviseNetworkpolicyGadget",
+          "TestAuditSeccomp",
+          "TestRunInsecure",
+          "TestSchedCLS",
+          "TestCiUprobe",
+          "TestTCPDump",
+          "TestTraceDNS",
+          "TestTraceDNSTCP",
+          "TestTraceOomKill",
+          "TestTraceSNI",
+          "TestTraceSNI_IPv6",
+          "TestTraceTCPretrans",
+          "TestTraceTLS"
+        ]
+      }
     }
   ],
   "test-gadgets-k8s_test-gadgets-k8s-cri-o": [
@@ -103599,64 +103609,6 @@
     }
   ],
   "test-gadgets-local_test-gadgets-local-docker": [
-    {
-      "id": "22547_1",
-      "run_id": "49530221454",
-      "ref_name": "main",
-      "pull_request": {
-        "id": "",
-        "author": "",
-        "title": ""
-      },
-      "summary": {
-        "conclusion": "success",
-        "pass": [
-          "TestAuditSeccomp",
-          "TestContainerFiltering",
-          "TestDatasourceContainers",
-          "TestDatasourceContainersPreCreate",
-          "TestCiGpu",
-          "TestRunInsecure",
-          "TestSchedCLS",
-          "TestCiStacks",
-          "TestIterMapElem",
-          "TestCiUprobe",
-          "TestGpuTop",
-          "TestGpuTopPerPid",
-          "TestProfileCpuOtelStacks/3.13-slim",
-          "TestProfileCpuOtelStacks/3.15-slim",
-          "TestSnapshotProcess",
-          "TestSnapshotSocket",
-          "TestTCPDump",
-          "TestTopBlockio",
-          "TestTopFile",
-          "TestTopProcess",
-          "TestTopTcp",
-          "TestTraceBind",
-          "TestTraceCapabilities",
-          "TestTraceDNS",
-          "TestTraceDNSTCP",
-          "TestTraceExec",
-          "TestTraceFSSlower",
-          "TestTraceGpuStarvation",
-          "TestTraceLink",
-          "TestTraceMount",
-          "TestTraceOpen",
-          "TestTraceRename",
-          "TestTraceSignal",
-          "TestTraceSNI",
-          "TestTraceSNI_IPv6",
-          "TestTraceTCP",
-          "TestTraceTCPretrans",
-          "TestTraceloop"
-        ],
-        "fail": null,
-        "skip": [
-          "TestAdviseNetworkpolicyGadget",
-          "TestTraceOomKill"
-        ]
-      }
-    },
     {
       "id": "22551_1",
       "run_id": "49549172053",
@@ -109430,12 +109382,10 @@
           "TestTraceOomKill"
         ]
       }
-    }
-  ],
-  "gadgets-unittest_gadgets-unittest": [
+    },
     {
-      "id": "22547_1",
-      "run_id": "49530221454",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -109445,138 +109395,55 @@
       "summary": {
         "conclusion": "success",
         "pass": [
-          "TestAdviseSeccompGadget/all_containers",
-          "TestAdviseSeccompGadget/specific_container",
           "TestAuditSeccomp",
-          "TestBpfstatsGadget/by_gadget",
-          "TestBpfstatsGadget/by_programs",
-          "TestInspectCmd",
-          "TestExtraInfoLeak",
-          "TestInnerFields",
-          "TestDeadlock",
-          "TestFdpassGadget/basic",
-          "TestFsnotifyGadget/captures_inotify_event",
-          "TestProfileBlockio",
-          "TestProfileCpu",
-          "TestProfileCuda",
-          "TestProfileQdiscLatency",
-          "TestProfileTcprtt",
-          "TestSnapshotFileGadget/captures_events_with_no_filter",
-          "TestSnapshotFileGadget/captures_events_with_matching_filter",
-          "TestSnapshotFileGadget/captures_no_events_with_no_matching_filter",
-          "TestSnapshotProcessGadget/captures_events_with_no_filter",
-          "TestSnapshotProcessGadget/captures_no_events_with_no_matching_filter",
-          "TestSnapshotProcessGadget/captures_events_with_matching_filter",
-          "TestSnapshotProcessGadget/no_threads_are_captured",
+          "TestContainerFiltering",
+          "TestDatasourceContainers",
+          "TestDatasourceContainersPreCreate",
+          "TestCiGpu",
+          "TestRunInsecure",
+          "TestSchedCLS",
+          "TestCiStacks",
+          "TestIterMapElem",
+          "TestCiUprobe",
+          "TestGpuTop",
+          "TestGpuTopPerPid",
+          "TestProfileCpuOtelStacks/3.13-slim",
+          "TestProfileCpuOtelStacks/3.15-slim",
+          "TestSnapshotProcess",
           "TestSnapshotSocket",
-          "TestTraceDns",
+          "TestTCPDump",
           "TestTopBlockio",
-          "TestTopCPUThrottle",
-          "TestTopFileGadget/captures_events_with_filter",
+          "TestTopFile",
           "TestTopProcess",
           "TestTopTcp",
-          "TestTraceBind/TCP4_loopback_on_fixed_port",
-          "TestTraceBind/TCP4_loopback_on_ephemeral_port",
-          "TestTraceBind/TCP6_loopback_on_fixed_port",
-          "TestTraceBind/UDP4_loopback_on_high_port",
-          "TestTraceBind/UDP6_loopback_on_ephemeral_port",
-          "TestTraceCapabilitiesGadget/raw_socket",
-          "TestTraceCapabilitiesGadget/device_access",
-          "TestTraceCapabilitiesGadget/perf_event_open",
-          "TestTraceCapabilitiesGadget/nice",
-          "TestNonAuditCapabilities",
-          "TestTraceExecGadget/large_argument_list",
-          "TestTraceExecGadget/mount_namespace_filter_blocked",
-          "TestTraceExecGadget/error",
-          "TestTraceExecGadget/failed_exec_argv0_differs_from_path",
-          "TestTraceExecGadget/successful_exec_from_thread",
-          "TestTraceExecGadget/simple_executable",
-          "TestTraceExecGadget/uid_gid",
-          "TestTraceExecGadget/ctime",
-          "TestTraceExecGadget/failed_exec_from_thread",
-          "TestTraceExecTty",
-          "TestTraceFsslower",
+          "TestTraceBind",
+          "TestTraceCapabilities",
+          "TestTraceDNS",
+          "TestTraceDNSTCP",
+          "TestTraceExec",
+          "TestTraceFSSlower",
           "TestTraceGpuStarvation",
-          "TestTraceInitModuleGadget/init_module_no_matching_filter",
-          "TestTraceInitModuleGadget/init_module_matching_filter",
-          "TestTraceInitModuleGadget/finit_module_captures_all_events",
-          "TestTraceInitModuleGadget/finit_module_matching_filter",
-          "TestTraceInitModuleGadget/init_module_captures_all_events",
-          "TestTraceLinkGadget/captures_events_with_matching_filter",
-          "TestTraceLinkGadget/captures_symlink_event",
-          "TestTraceLinkGadget/event_has_UID_and_GID_of_user_generating_event",
-          "TestTraceLinkGadget/captures_all_events_with_no_filters_configured",
-          "TestTraceLinkGadget/captures_no_events_with_no_matching_filter",
-          "TestTraceMalloc",
+          "TestTraceLink",
           "TestTraceMount",
-          "TestTraceOomkill",
-          "TestFiltering/#00",
-          "TestFiltering/mntns=true,",
-          "TestFiltering/pid=true,",
-          "TestFiltering/tid=true,",
-          "TestFiltering/uid=true,",
-          "TestFiltering/gid=true,",
-          "TestFiltering/comm=true,",
-          "TestFiltering/mntns=false,",
-          "TestFiltering/pid=false,",
-          "TestFiltering/tid=false,",
-          "TestFiltering/uid=false,",
-          "TestFiltering/gid=false,",
-          "TestFiltering/comm=false,",
-          "TestFiltering/mntns=true,pid=true,tid=true,uid=true,gid=true,comm=true,",
-          "TestFiltering/mntns=false,pid=false,tid=false,uid=false,gid=false,comm=false,",
-          "TestFiltering/mntns=true,pid=true,tid=true,uid=true,gid=true,comm=false,",
-          "TestFiltering/mntns=true,pid=true,tid=true,uid=true,gid=false,comm=true,",
-          "TestFiltering/mntns=true,pid=true,tid=true,uid=false,gid=true,comm=true,",
-          "TestFiltering/mntns=true,pid=true,tid=false,uid=true,gid=true,comm=true,",
-          "TestFiltering/mntns=true,pid=false,tid=true,uid=true,gid=true,comm=true,",
-          "TestFiltering/mntns=false,pid=true,tid=true,uid=true,gid=true,comm=true,",
-          "TestTraceOpenGadget/captures_all_events_with_no_filters_configured",
-          "TestTraceOpenGadget/captures_events_with_matching_filter",
-          "TestTraceOpenGadget/test_flags_and_mode",
-          "TestTraceOpenGadget/test_openat",
-          "TestTraceOpenGadget/test_symbolic_links",
-          "TestTraceOpenGadget/test_relative_path",
-          "TestTraceOpenGadget/event_has_UID_and_GID_of_user_generating_event",
-          "TestTraceOpenGadget/captures_no_events_with_no_matching_filter",
-          "TestTraceOpenGadget/test_openat2",
-          "TestTraceOpenGadget/test_prefix_on_directory",
-          "TestTraceRenameGadget/captures_events_with_matching_filter",
-          "TestTraceRenameGadget/no_event_on_failed_rename",
-          "TestTraceRenameGadget/renameat2_noreplace_flag",
-          "TestTraceRenameGadget/long_name_is_truncated_not_dropped",
-          "TestTraceRenameGadget/paths_resolves_absolute_paths_from_dirfd",
-          "TestTraceRenameGadget/renameat2_exchange_flag",
-          "TestTraceRenameGadget/noop_rename_emits_event",
-          "TestTraceRenameGadget/paths_param_is_case_insensitive",
-          "TestTraceRenameGadget/paths_no_event_when_rename_fails_after_lsm_hook",
-          "TestTraceRenameGadget/no_event_for_filtered_task_with_stale_entry",
-          "TestTraceRenameGadget/event_has_UID_and_GID_of_user_generating_event",
-          "TestTraceRenameGadget/captures_all_events_with_no_filters_configured",
-          "TestTraceRenameGadget/captures_no_events_with_no_matching_filter",
-          "TestTraceSelinux",
-          "TestTraceSignalGadget/kill",
-          "TestTraceSignalGadget/sigterm",
-          "TestTraceSignalGadget/sigint",
-          "TestTraceSignalGadget/sigusr1",
-          "TestTraceSignalGadget/sigusr2",
-          "TestTraceSni",
-          "TestTraceTcpGadget/captures_close",
-          "TestTraceTcpGadget/captures_connect_sync_err",
-          "TestTraceTcpGadget/captures_connect_async_err",
-          "TestTraceTcpGadget/captures_accept",
-          "TestTraceTcpdrop",
-          "TestTraceTcpretrans",
-          "TestTraceloop",
-          "TestTtysnoopFull/simple_write"
+          "TestTraceOpen",
+          "TestTraceRename",
+          "TestTraceSignal",
+          "TestTraceSNI",
+          "TestTraceSNI_IPv6",
+          "TestTraceTCP",
+          "TestTraceTCPretrans",
+          "TestTraceTLS",
+          "TestTraceloop"
         ],
         "fail": null,
         "skip": [
-          "TestTraceLsm",
-          "TestTraceSelinuxDenial"
+          "TestAdviseNetworkpolicyGadget",
+          "TestTraceOomKill"
         ]
       }
-    },
+    }
+  ],
+  "gadgets-unittest_gadgets-unittest": [
     {
       "id": "22551_1",
       "run_id": "49549172053",
@@ -123791,6 +123658,159 @@
           "TestTraceTLSGadget/msg_trunc_one_byte",
           "TestTraceTLSGadget/client_only_peer_closes",
           "TestTraceTLSGadget/interleaved_writers",
+          "TestTraceTLSGadget/fin_is_not_a_loss",
+          "TestTraceTLSGadget/plain_tcp_no_event",
+          "TestTraceloop",
+          "TestTtysnoopFull/simple_write"
+        ],
+        "fail": null,
+        "skip": [
+          "TestTraceLsm",
+          "TestTraceSelinuxDenial"
+        ]
+      }
+    },
+    {
+      "id": "22701_1",
+      "run_id": "52506150249",
+      "ref_name": "main",
+      "pull_request": {
+        "id": "",
+        "author": "",
+        "title": ""
+      },
+      "summary": {
+        "conclusion": "success",
+        "pass": [
+          "TestAdviseSeccompGadget/all_containers",
+          "TestAdviseSeccompGadget/specific_container",
+          "TestAuditSeccomp",
+          "TestBpfstatsGadget/by_gadget",
+          "TestBpfstatsGadget/by_programs",
+          "TestInspectCmd",
+          "TestExtraInfoLeak",
+          "TestInnerFields",
+          "TestDeadlock",
+          "TestFdpassGadget/basic",
+          "TestFsnotifyGadget/captures_inotify_event",
+          "TestProfileBlockio",
+          "TestProfileCpu",
+          "TestProfileCuda",
+          "TestProfileQdiscLatency",
+          "TestProfileTcprtt",
+          "TestSnapshotFileGadget/captures_events_with_no_filter",
+          "TestSnapshotFileGadget/captures_events_with_matching_filter",
+          "TestSnapshotFileGadget/captures_no_events_with_no_matching_filter",
+          "TestSnapshotProcessGadget/captures_no_events_with_no_matching_filter",
+          "TestSnapshotProcessGadget/captures_events_with_matching_filter",
+          "TestSnapshotProcessGadget/no_threads_are_captured",
+          "TestSnapshotProcessGadget/captures_events_with_no_filter",
+          "TestSnapshotSocket",
+          "TestTraceDns",
+          "TestTopBlockio",
+          "TestTopCPUThrottle",
+          "TestTopFileGadget/captures_events_with_filter",
+          "TestTopProcess",
+          "TestTopTcp",
+          "TestTraceBind/TCP4_loopback_on_fixed_port",
+          "TestTraceBind/TCP4_loopback_on_ephemeral_port",
+          "TestTraceBind/TCP6_loopback_on_fixed_port",
+          "TestTraceBind/UDP4_loopback_on_high_port",
+          "TestTraceBind/UDP6_loopback_on_ephemeral_port",
+          "TestTraceCapabilitiesGadget/raw_socket",
+          "TestTraceCapabilitiesGadget/device_access",
+          "TestTraceCapabilitiesGadget/perf_event_open",
+          "TestTraceCapabilitiesGadget/nice",
+          "TestNonAuditCapabilities",
+          "TestTraceExecGadget/uid_gid",
+          "TestTraceExecGadget/ctime",
+          "TestTraceExecGadget/successful_exec_from_thread",
+          "TestTraceExecGadget/failed_exec_from_thread",
+          "TestTraceExecGadget/simple_executable",
+          "TestTraceExecGadget/large_argument_list",
+          "TestTraceExecGadget/mount_namespace_filter_blocked",
+          "TestTraceExecGadget/error",
+          "TestTraceExecGadget/failed_exec_argv0_differs_from_path",
+          "TestTraceExecTty",
+          "TestTraceFsslower",
+          "TestTraceGpuStarvation",
+          "TestTraceInitModuleGadget/init_module_captures_all_events",
+          "TestTraceInitModuleGadget/init_module_no_matching_filter",
+          "TestTraceInitModuleGadget/init_module_matching_filter",
+          "TestTraceInitModuleGadget/finit_module_captures_all_events",
+          "TestTraceInitModuleGadget/finit_module_matching_filter",
+          "TestTraceLinkGadget/event_has_UID_and_GID_of_user_generating_event",
+          "TestTraceLinkGadget/captures_all_events_with_no_filters_configured",
+          "TestTraceLinkGadget/captures_no_events_with_no_matching_filter",
+          "TestTraceLinkGadget/captures_events_with_matching_filter",
+          "TestTraceLinkGadget/captures_symlink_event",
+          "TestTraceMalloc",
+          "TestTraceMount",
+          "TestTraceOomkill",
+          "TestFiltering/#00",
+          "TestFiltering/mntns=true,",
+          "TestFiltering/pid=true,",
+          "TestFiltering/tid=true,",
+          "TestFiltering/uid=true,",
+          "TestFiltering/gid=true,",
+          "TestFiltering/comm=true,",
+          "TestFiltering/mntns=false,",
+          "TestFiltering/pid=false,",
+          "TestFiltering/tid=false,",
+          "TestFiltering/uid=false,",
+          "TestFiltering/gid=false,",
+          "TestFiltering/comm=false,",
+          "TestFiltering/mntns=true,pid=true,tid=true,uid=true,gid=true,comm=true,",
+          "TestFiltering/mntns=false,pid=false,tid=false,uid=false,gid=false,comm=false,",
+          "TestFiltering/mntns=true,pid=true,tid=true,uid=true,gid=true,comm=false,",
+          "TestFiltering/mntns=true,pid=true,tid=true,uid=true,gid=false,comm=true,",
+          "TestFiltering/mntns=true,pid=true,tid=true,uid=false,gid=true,comm=true,",
+          "TestFiltering/mntns=true,pid=true,tid=false,uid=true,gid=true,comm=true,",
+          "TestFiltering/mntns=true,pid=false,tid=true,uid=true,gid=true,comm=true,",
+          "TestFiltering/mntns=false,pid=true,tid=true,uid=true,gid=true,comm=true,",
+          "TestTraceOpenGadget/captures_no_events_with_no_matching_filter",
+          "TestTraceOpenGadget/captures_events_with_matching_filter",
+          "TestTraceOpenGadget/test_openat",
+          "TestTraceOpenGadget/test_openat2",
+          "TestTraceOpenGadget/test_symbolic_links",
+          "TestTraceOpenGadget/test_prefix_on_directory",
+          "TestTraceOpenGadget/captures_all_events_with_no_filters_configured",
+          "TestTraceOpenGadget/test_flags_and_mode",
+          "TestTraceOpenGadget/test_relative_path",
+          "TestTraceOpenGadget/event_has_UID_and_GID_of_user_generating_event",
+          "TestTraceRenameGadget/captures_all_events_with_no_filters_configured",
+          "TestTraceRenameGadget/renameat2_exchange_flag",
+          "TestTraceRenameGadget/noop_rename_emits_event",
+          "TestTraceRenameGadget/long_name_is_truncated_not_dropped",
+          "TestTraceRenameGadget/paths_resolves_absolute_paths_from_dirfd",
+          "TestTraceRenameGadget/paths_no_event_when_rename_fails_after_lsm_hook",
+          "TestTraceRenameGadget/no_event_for_filtered_task_with_stale_entry",
+          "TestTraceRenameGadget/captures_no_events_with_no_matching_filter",
+          "TestTraceRenameGadget/captures_events_with_matching_filter",
+          "TestTraceRenameGadget/no_event_on_failed_rename",
+          "TestTraceRenameGadget/renameat2_noreplace_flag",
+          "TestTraceRenameGadget/paths_param_is_case_insensitive",
+          "TestTraceRenameGadget/event_has_UID_and_GID_of_user_generating_event",
+          "TestTraceSelinux",
+          "TestTraceSignalGadget/kill",
+          "TestTraceSignalGadget/sigterm",
+          "TestTraceSignalGadget/sigint",
+          "TestTraceSignalGadget/sigusr1",
+          "TestTraceSignalGadget/sigusr2",
+          "TestTraceSni",
+          "TestTraceTcpGadget/captures_connect_async_err",
+          "TestTraceTcpGadget/captures_accept",
+          "TestTraceTcpGadget/captures_close",
+          "TestTraceTcpGadget/captures_connect_sync_err",
+          "TestTraceTcpdrop",
+          "TestTraceTcpretrans",
+          "TestTraceTLSGadget/tls13_hybrid",
+          "TestTraceTLSGadget/tls13_classical",
+          "TestTraceTLSGadget/tls12_cert",
+          "TestTraceTLSGadget/cap_reached",
+          "TestTraceTLSGadget/client_only_peer_closes",
+          "TestTraceTLSGadget/interleaved_writers",
+          "TestTraceTLSGadget/msg_trunc_one_byte",
           "TestTraceTLSGadget/fin_is_not_a_loss",
           "TestTraceTLSGadget/plain_tcp_no_event",
           "TestTraceloop",
@@ -233572,70 +233592,6 @@
   ],
   "test-integration-minikube_containerd-nri": [
     {
-      "id": "22544_1",
-      "run_id": "49521572169",
-      "ref_name": "main",
-      "pull_request": {
-        "id": "",
-        "author": "",
-        "title": ""
-      },
-      "summary": {
-        "conclusion": "success",
-        "pass": [
-          "TestMultiTenancyTokenReviewNamespacePolicy",
-          "TestAdviseNetworkpolicyGadget",
-          "TestContainerFiltering",
-          "TestDatasourceContainers",
-          "TestSchedCLS",
-          "TestSnapshotProcess",
-          "TestSnapshotSocket",
-          "TestTCPDump",
-          "TestTopBlockio",
-          "TestTopFile",
-          "TestTopProcess",
-          "TestTopTcp",
-          "TestTraceBind",
-          "TestTraceCapabilities",
-          "TestTraceDNS",
-          "TestTraceDNSTCP",
-          "TestTraceExec",
-          "TestTraceFSSlower",
-          "TestTraceLink",
-          "TestTraceMount",
-          "TestTraceOomKill",
-          "TestTraceOpen",
-          "TestTraceRename",
-          "TestTraceSignal",
-          "TestTraceSNI",
-          "TestTraceSNI_IPv6",
-          "TestTraceTCP",
-          "TestTraceloop"
-        ],
-        "fail": null,
-        "skip": [
-          "TestEnrichmentPodLabelExistingPod",
-          "TestEnrichmentPodLabelNewPod",
-          "TestListContainers",
-          "TestWatchCreatedContainers",
-          "TestWatchDeletedContainers",
-          "TestPodWithSecurityContext",
-          "TestAuditSeccomp",
-          "TestDatasourceContainersPreCreate",
-          "TestCiGpu",
-          "TestRunInsecure",
-          "TestCiStacks",
-          "TestIterMapElem",
-          "TestCiUprobe",
-          "TestGpuTop",
-          "TestGpuTopPerPid",
-          "TestProfileCpuOtelStacks",
-          "TestTraceGpuStarvation",
-          "TestTraceTCPretrans"
-        ]
-      }
-    },
-    {
       "id": "22547_1",
       "run_id": "49530221454",
       "ref_name": "main",
@@ -240002,12 +239958,10 @@
           "TestTraceTCPretrans"
         ]
       }
-    }
-  ],
-  "test-integration-minikube_cri-o-nri": [
+    },
     {
-      "id": "22544_1",
-      "run_id": "49521572169",
+      "id": "22701_1",
+      "run_id": "52506150249",
       "ref_name": "main",
       "pull_request": {
         "id": "",
@@ -240044,6 +239998,7 @@
           "TestTraceSNI",
           "TestTraceSNI_IPv6",
           "TestTraceTCP",
+          "TestTraceTLS",
           "TestTraceloop"
         ],
         "fail": null,
@@ -240068,7 +240023,9 @@
           "TestTraceTCPretrans"
         ]
       }
-    },
+    }
+  ],
+  "test-integration-minikube_cri-o-nri": [
     {
       "id": "22547_1",
       "run_id": "49530221454",
@@ -246379,6 +246336,71 @@
         "id": "5884",
         "author": "dependabot[bot]",
         "title": "ci: bump actions/upload-artifact from 7.0.1 to 7.0.2"
+      },
+      "summary": {
+        "conclusion": "success",
+        "pass": [
+          "TestMultiTenancyTokenReviewNamespacePolicy",
+          "TestAdviseNetworkpolicyGadget",
+          "TestContainerFiltering",
+          "TestDatasourceContainers",
+          "TestSchedCLS",
+          "TestSnapshotProcess",
+          "TestSnapshotSocket",
+          "TestTCPDump",
+          "TestTopBlockio",
+          "TestTopFile",
+          "TestTopProcess",
+          "TestTopTcp",
+          "TestTraceBind",
+          "TestTraceCapabilities",
+          "TestTraceDNS",
+          "TestTraceDNSTCP",
+          "TestTraceExec",
+          "TestTraceFSSlower",
+          "TestTraceLink",
+          "TestTraceMount",
+          "TestTraceOomKill",
+          "TestTraceOpen",
+          "TestTraceRename",
+          "TestTraceSignal",
+          "TestTraceSNI",
+          "TestTraceSNI_IPv6",
+          "TestTraceTCP",
+          "TestTraceTLS",
+          "TestTraceloop"
+        ],
+        "fail": null,
+        "skip": [
+          "TestEnrichmentPodLabelExistingPod",
+          "TestEnrichmentPodLabelNewPod",
+          "TestListContainers",
+          "TestWatchCreatedContainers",
+          "TestWatchDeletedContainers",
+          "TestPodWithSecurityContext",
+          "TestAuditSeccomp",
+          "TestDatasourceContainersPreCreate",
+          "TestCiGpu",
+          "TestRunInsecure",
+          "TestCiStacks",
+          "TestIterMapElem",
+          "TestCiUprobe",
+          "TestGpuTop",
+          "TestGpuTopPerPid",
+          "TestProfileCpuOtelStacks",
+          "TestTraceGpuStarvation",
+          "TestTraceTCPretrans"
+        ]
+      }
+    },
+    {
+      "id": "22701_1",
+      "run_id": "52506150249",
+      "ref_name": "main",
+      "pull_request": {
+        "id": "",
+        "author": "",
+        "title": ""
       },
       "summary": {
         "conclusion": "success",
